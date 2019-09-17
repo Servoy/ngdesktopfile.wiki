@@ -73,3 +73,66 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 path | string | Path to file | Required
 errorCallback | function | callback for events | Optional
+
+### getFileStats
+Return a 'stats' object containing related file's information's. Please use forward slashes (/) instead of backward slashes in the path
+
+**Stats Object**
+
+isBlockDevice: Returns true if the Stats object describes a block device.
+
+isCharacterDevice: Returns true if the Stats object describes a character device.
+
+isDirectory: Returns true if the Stats object describes a file system directory.
+
+isFIFO: Returns true if the Stats object describes a first-in-first-out (FIFO) pipe.
+
+isFile: Returns true if the Stats object describes a regular file.
+
+isSocket: Returns true if the Stats object describes a socket.
+
+isSymbolicLink: Returns true if the Stats object describes a symbolic link. This method is only valid when using lstat().
+
+dev: The numeric identifier of the device containing the file.
+
+ino: The file system specific "Inode" number for the file.
+
+mode: A bit-field describing the file type and mode.
+
+nlink: The number of hard-links that exist for the file.
+
+uid: The numeric user identifier of the user that owns the file (POSIX).
+
+gid: The numeric group identifier of the group that owns the file (POSIX).
+
+rdev: A numeric device identifier if the file is considered "special".
+
+size: The size of the file in bytes.
+
+blksize: The file system block size for i/o operations.
+
+blocks: The number of blocks allocated for this file.
+
+atimeMs: The timestamp indicating the last time this file was accessed expressed in milliseconds since the POSIX Epoch.
+
+mtimeMs: The timestamp indicating the last time this file was modified expressed in milliseconds since the POSIX Epoch.
+
+ctimeMs: The timestamp indicating the last time the file status was changed expressed in milliseconds since the POSIX Epoch.
+
+birthtimeMs: The timestamp indicating the creation time of this file expressed in milliseconds since the POSIX Epoch.
+
+atimeNs: Only present when bigint: true is passed into the method that generates the object. The timestamp indicating the last time this file was accessed expressed in nanoseconds since the POSIX Epoch.
+
+mtimeNs: Only present when bigint: true is passed into the method that generates the object. The timestamp indicating the last time this file was modified expressed in nanoseconds since the POSIX Epoch.
+
+ctimeNs: Only present when bigint: true is passed into the method that generates the object. The timestamp indicating the last time the file status was changed expressed in nanoseconds since the POSIX Epoch.
+
+birthtimeNs: Only present when bigint: true is passed into the method that generates the object. The timestamp indicating the creation time of this file expressed in nanoseconds since the POSIX Epoch.
+
+atime: The timestamp indicating the last time this file was accessed.
+
+mtime: The timestamp indicating the last time this file was modified.
+
+ctime: The timestamp indicating the last time the file status was changed.
+
+birthtime: The timestamp indicating the creation time of this file.
