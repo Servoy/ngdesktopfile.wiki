@@ -11,4 +11,46 @@ First import the service using one of the release [binaries](https://github.com/
 ## Method Summary
 
 ### homeDir
-Returns the home directory
+Returns the home dir of the user like c:/users/[username] under windows. Will return always a both with forward slashes.
+
+### tmpDir
+Returns the tmp directory of the client machine. Will return always a both with forward slashes.
+
+### listDir
+returns an array of filenames that are in the given path. Please use forward slashes (/) instead of backward slashes.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to lookup | Required
+
+### watchFile
+Watches a give path, that should represent a file, for modifications. Please use forward slashes (/) instead of backward slashes in the path/filename.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
+callback | function | callback for events | Required
+
+### unwatchFile
+Removes the watch to the file that was added by the watchFile() function. Please use forward slashes (/) instead of backward slashes in the path/filename.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
+
+### writeFile
+Watches a give path, that should represent a file, for modifications. Please use forward slashes (/) instead of backward slashes in the path/filename.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
+bytes | byte array | File bytes | Required
+
