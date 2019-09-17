@@ -61,7 +61,15 @@ Reads the given bytes of a path, the callback is a function that will get as par
 
 Type | Name | Summary | Required
 --- | --- | --- | ---
-callback | function | callback for events | Required
+callback | function | callback for events | Optional
 path | string | Path to file | Required
 
+### deleteFile
+Delete a files at given path. Please use forward slashes (/) instead of backward slashes in the path/filename.
 
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
+errorCallback | function | callback for events | Optional
