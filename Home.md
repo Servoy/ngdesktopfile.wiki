@@ -1,4 +1,4 @@
-Welcome to the **ngdesktopfile** wiki! This wiki provides comprehensive documentation to using the **ngdesktopfile** web service. This service works with the NGDesktop Client as a bridge to execute client side calls dealing with files management from Servoy.
+Welcome to the **ngdesktopfile** wiki! This wiki provides comprehensive documentation to using the **ngdesktopfile** web service. This service works with the NGDesktop Client as a bridge to execute client side calls dealing with filesystem from Servoy.
 
 
 # Getting Started
