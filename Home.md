@@ -45,7 +45,7 @@ Type | Name | Summary | Required
 path | string | Path to file | Required
 
 ### writeFile
-Watches a give path, that should represent a file, for modifications. Please use forward slashes (/) instead of backward slashes in the path/filename.
+Writes the given bytes to the path, if the path has sub directories that are not there then those are made. If the path is missing or contain only the file name then the native system dialog for saving files it is called. Please use forward slashes (/) instead of backward slashes in the path/filenam
 
 **Params**
 
