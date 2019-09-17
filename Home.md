@@ -45,7 +45,7 @@ Type | Name | Summary | Required
 path | string | Path to file | Required
 
 ### writeFile
-Writes the given bytes to the path, if the path has sub directories that are not there then those are made. If the path is missing or contain only the file name then the native system dialog for saving files it is called. Please use forward slashes (/) instead of backward slashes in the path/filenam
+Writes the given bytes to the path, if the path has sub directories that are not there then those are made. If the path is missing or contain only the file name then the native system dialog for saving files it is called. Please use forward slashes (/) instead of backward slashes in the path/filename.
 
 **Params**
 
@@ -53,4 +53,15 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 path | string | Path to file | Required
 bytes | byte array | File bytes | Required
+
+### readFile
+Reads the given bytes of a path, the callback is a function that will get as parameters the 'path' as a String and the 'file' as a JSUpload object. If the path is missing or contain only the file name then the native system dialog for opening files it is called. Please use forward slashes (/) instead of backward slashes in the path/filename
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+callback | function | callback for events | Required
+path | string | Path to file | Required
+
 
