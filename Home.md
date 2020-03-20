@@ -44,6 +44,31 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 path | string | Path to file | Required
 
+### watchDir
+Watch a directory for changes at the given path.
+The following events will be generated:
+ - add is for adding file
+ - addDir is for adding folders
+ - unlink is for deleting files
+ - unlinkDir is for delete folders
+ - change is for changing files
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to directory | Required
+callback | string | callback for events | Required
+
+### unwatchDir
+Stop watching a directory found at the given path.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to directory | Required
+
 ### writeFile
 Writes the given bytes to the path, if the path has sub directories that are not there then those are made. If the path is missing or contain only the file name then the native system dialog for saving files it is called. Please use forward slashes (/) instead of backward slashes in the path/filename.
 
@@ -63,6 +88,15 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 callback | function | callback for events | Optional
 path | string | Path to file | Required
+
+### selectDirectory
+Select a folder and pass its path to the callback
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+callback | string | callback for selected folder | Required
 
 ### deleteFile
 Delete a files at given path. Please use forward slashes (/) instead of backward slashes in the path/filename.
