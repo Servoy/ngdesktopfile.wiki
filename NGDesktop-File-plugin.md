@@ -156,15 +156,12 @@ Type | Name | Summary | Required
 callback | function | Callback to be called | Required
 options | object | Dialog's options | Optional
 
-Core options are
+Core options are:
 
-title: String the dialog title.
-
-defaultPath: String - absolute directory path, absolute file path, or file name to use by default.
-
-buttonLabel: String - custom label for the confirmation button, when left empty the default label will be used.
-
-filters: Array<{name: String, extensions: Array<String>}> - an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
+ - title: String the dialog title.
+ - defaultPath: String - absolute directory path, absolute file path, or file name to use by default.
+ - buttonLabel: String - custom label for the confirmation button, when left empty the default label will be used.
+ - filters: Array<{name: String, extensions: Array<String>}> - an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
 
 ### showSaveDialogSync
 To not block any process, showSaveDialog with a callback method is preferred over this method
@@ -176,15 +173,12 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 options | object | Dialog's options | Optional
 
-Core options are
+Core options are:
 
-title: String the dialog title.
-
-defaultPath: String - absolute directory path, absolute file path, or file name to use by default.
-
-buttonLabel: String - custom label for the confirmation button, when left empty the default label will be used.
-
-filters: Array<{name: String, extensions: Array<String>}> - an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
+ - title: String the dialog title.
+ - defaultPath: String - absolute directory path, absolute file path, or file name to use by default.
+ - buttonLabel: String - custom label for the confirmation button, when left empty the default label will be used.
+ - filters: Array<{name: String, extensions: Array<String>}> - an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
 
 ### showOpenDialog
 Shows a file open dialog and calls the callback with the selected file path(s)
@@ -197,23 +191,18 @@ Type | Name | Summary | Required
 callback | function | Callback to be called | Required
 options | object | Dialog's options | Optional
 
-Core options are
+Core options are:
  
-title: String the dialog title.
-
-defaultPath: String the default (starting) path.
-
-buttonLabel: String custom label for the confirmation button, when left empty the default label will be used.
-
-filters: Array<{name: String, extensions: Array<String>}> an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }]).
+ - title: String the dialog title.
+ - defaultPath: String the default (starting) path.
+ - buttonLabel: String custom label for the confirmation button, when left empty the default label will be used.
+ - filters: Array<{name: String, extensions: Array<String>}> an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }]).
 
 properties: an Array of property keywords such as
 
- 	openFile: Allow files to be selected.
-
- 	openDirectory: Allow directories to be selected.
-
-	multiSelections: Allow multiple paths to be selected.
+ - openFile: Allow files to be selected.
+ - openDirectory: Allow directories to be selected.
+ - multiSelections: Allow multiple paths to be selected.
 
 ### showOpenDialogSync
 Shows a file open dialog and calls the callback with the selected file path(s)
@@ -226,23 +215,18 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 options | object | Dialog's options | Optional
 
-Core options are
+Core options are:
  
-title: String the dialog title.
-
-defaultPath: String the default (starting) path.
-
-buttonLabel: String custom label for the confirmation button, when left empty the default label will be used.
-
-filters: Array<{name: String, extensions: Array<String>}> an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
+ - title: String the dialog title.
+ - defaultPath: String the default (starting) path.
+ - buttonLabel: String custom label for the confirmation button, when left empty the default label will be used.
+ - filters: Array<{name: String, extensions: Array<String>}> an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
 
 properties: an Array of property keywords such as 
 
- 	openFile: Allow files to be selected.
-
- 	openDirectory: Allow directories to be selected.
-
-	multiSelections: Allow multiple paths to be selected.
+ - openFile: Allow files to be selected.
+ - openDirectory: Allow directories to be selected.
+ - multiSelections: Allow multiple paths to be selected.
 
 ### getFileStats
 Return a 'stats' object containing related file's information's. Please use forward slashes (/) instead of backward slashes in the path
