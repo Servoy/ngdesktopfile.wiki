@@ -158,9 +158,12 @@ options | object | Dialog's options | Optional
 
 Core options are
 
-title: String the dialog title
+title: String the dialog title.
+
 defaultPath: String - absolute directory path, absolute file path, or file name to use by default.
+
 buttonLabel: String - custom label for the confirmation button, when left empty the default label will be used.
+
 filters: Array<{name: String, extensions: Array<String>}> - an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
 
 ### showSaveDialogSync
@@ -175,9 +178,12 @@ options | object | Dialog's options | Optional
 
 Core options are
 
-title: String the dialog title
+title: String the dialog title.
+
 defaultPath: String - absolute directory path, absolute file path, or file name to use by default.
+
 buttonLabel: String - custom label for the confirmation button, when left empty the default label will be used.
+
 filters: Array<{name: String, extensions: Array<String>}> - an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
 
 ### showOpenDialog
@@ -193,13 +199,20 @@ options | object | Dialog's options | Optional
 
 Core options are
  
-title: String the dialog title
-defaultPath: String the default (starting) path
+title: String the dialog title.
+
+defaultPath: String the default (starting) path.
+
 buttonLabel: String custom label for the confirmation button, when left empty the default label will be used.
-filters: Array<{name: String, extensions: Array<String>}> an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
-properties: an Array of property keywords such as 
+
+filters: Array<{name: String, extensions: Array<String>}> an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }]).
+
+properties: an Array of property keywords such as
+
  	openFile: Allow files to be selected.
+
  	openDirectory: Allow directories to be selected.
+
 	multiSelections: Allow multiple paths to be selected.
 
 ### showOpenDialogSync
@@ -215,13 +228,20 @@ options | object | Dialog's options | Optional
 
 Core options are
  
-title: String the dialog title
-defaultPath: String the default (starting) path
+title: String the dialog title.
+
+defaultPath: String the default (starting) path.
+
 buttonLabel: String custom label for the confirmation button, when left empty the default label will be used.
+
 filters: Array<{name: String, extensions: Array<String>}> an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
+
 properties: an Array of property keywords such as 
+
  	openFile: Allow files to be selected.
+
  	openDirectory: Allow directories to be selected.
+
 	multiSelections: Allow multiple paths to be selected.
 
 ### getFileStats
