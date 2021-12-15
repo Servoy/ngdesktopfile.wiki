@@ -133,15 +133,6 @@ Type | Name | Summary | Required
 path | string | Path to file | Required
 errorCallback | function | callback for events | Optional
 
-### deleteFileSync
-Delete the given file, returning a boolean indicating success or failure
-
-**Params**
-
-Type | Name | Summary | Required
---- | --- | --- | ---
-path | string | Path to file | Required
-
 ### selectDirectory
 Select a folder and pass its path to the callback
 
