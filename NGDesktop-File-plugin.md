@@ -303,7 +303,7 @@ encoding | string | encoding text (defaults to utf8)
 The supportd encoding is mapping to the list provided by nodejs (https://nodejs.org/api/buffer.html#buffers-and-character-encodings) 
 
 
-### readTXTFilSync
+### readTXTFileSync
 Reads and returns the text of the given file.
 
 **Params**
