@@ -228,6 +228,102 @@ properties: an Array of property keywords such as
  - openDirectory: Allow directories to be selected.
  - multiSelections: Allow multiple paths to be selected.
 
+### openFile
+Opens a file specified at the given path on the client. This path must exist on the client's machine, you can't open a file with a path pointing to a file on the server, use writeFile() first to write it to the clients machine. It returns a string value. If the value is empty, then the file has been successfully opened, otherwise the string contains the error message.
+			 
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to the file | Required
+
+### exists
+Test whether or not the given path exists by checking with the file system. It returns true if the path exists, false otherwise.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to the file | Required
+
+### appendToTXTFile
+Synchronously append data to a file, creating the file if it does not yet exist. Return a boolean indicating success or failure
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to the file | Required
+text | string | Text to be added | Required
+encoding | string | encoding text (defaults to utf8)
+
+The supportd encoding is mapping to the list provided by nodejs (https://nodejs.org/api/buffer.html#buffers-and-character-encodings) 
+
+### copyFile
+Synchronously copies src to dest. By default, dest is overwritten if it already exists. Return boolean to indicate success or failure
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+src | string | Source filepath | Required
+dest | string | Destination filepath | Required
+overwrite | boolean | Default to true | Optional
+
+### createFolder
+Synchronously creates a folder, including any necessary but nonexistent parent folders. Return boolean to indicate success or failure
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Folder's path | Required
+
+### deleteFolder
+Synchronously deletes a folder, fails when folder is not empty. Return boolean to indicate success or failure
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Folder's path | Required
+
+### renameFile
+Synchronously rename file at oldPath to the pathname provided as newPath. In the case that newPath already exists, it will be overwritten. Return boolean to indicate success or failure
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+oldPath | string | Current file's path | Required
+newPath | string | new file's path | Required
+
+### writeTXTFileSync
+Synchronously writes text to the given file
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to the file | Required
+text | string | Text to be added | Required
+encoding | string | encoding text (defaults to utf8)
+
+The supportd encoding is mapping to the list provided by nodejs (https://nodejs.org/api/buffer.html#buffers-and-character-encodings) 
+
+
+### readTXTFilSync
+Reads and returns the text of the given file.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to the file | Required
+encoding | string | encoding text (defaults to utf8)
+
+The supportd encoding is mapping to the list provided by nodejs (https://nodejs.org/api/buffer.html#buffers-and-character-encodings) 
+
 ### getFileStats
 Return a 'stats' object containing related file's information's. Please use forward slashes (/) instead of backward slashes in the path
 
