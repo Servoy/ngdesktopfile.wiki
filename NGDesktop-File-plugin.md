@@ -25,25 +25,6 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 path | string | Path to lookup | Required
 
-### watchFile
-Watches a give path, that should represent a file, for modifications. Please use forward slashes (/) instead of backward slashes in the path/filename.
-
-**Params**
-
-Type | Name | Summary | Required
---- | --- | --- | ---
-path | string | Path to file | Required
-callback | function | callback for events | Required
-
-### unwatchFile
-Removes the watch to the file that was added by the watchFile() function. Please use forward slashes (/) instead of backward slashes in the path/filename.
-
-**Params**
-
-Type | Name | Summary | Required
---- | --- | --- | ---
-path | string | Path to file | Required
-
 ### watchDir
 Watch a directory for changes at the given path.
 The following events will be generated:
@@ -69,6 +50,25 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 path | string | Path to directory | Required
 
+### watchFile
+Watches a give path, that should represent a file, for modifications. Please use forward slashes (/) instead of backward slashes in the path/filename.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
+callback | function | callback for events | Required
+
+### unwatchFile
+Removes the watch to the file that was added by the watchFile() function. Please use forward slashes (/) instead of backward slashes in the path/filename.
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
+
 ### writeFile
 Writes the given bytes to the path, if the path has sub directories that are not there then those are made. If the path is missing or contain only the file name then the native system dialog for saving files it is called. Please use forward slashes (/) instead of backward slashes in the path/filename.
 
@@ -89,8 +89,33 @@ Type | Name | Summary | Required
 callback | function | callback for events | Optional
 path | string | Path to file | Required
 
-### selectDirectory
-Select a folder and pass its path to the callback
+### setReadOnly
+Set permissions to the specified file. If readOnly parameter is false, the file permisions flags will be set to read/write mode.
+Return a boolean indicating success or failure
+
+**Params**
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
+flag | boolean | Path to file | Required
+
+### getReadOnly
+Verify readonly status on the specified file. 
+Returns true for readonly status otherwise false
+
+**Params**
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
+
+### deletFileSync
+Delete the given file, returning a boolean indicating success or failure.
+Return boolean indicating success or failure
+
+**Params**
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
 
 **Params**
 
@@ -107,6 +132,97 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 path | string | Path to file | Required
 errorCallback | function | callback for events | Optional
+
+### deleteFileSync
+Delete the given file, returning a boolean indicating success or failure
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+path | string | Path to file | Required
+
+### selectDirectory
+Select a folder and pass its path to the callback
+
+### showSaveDialog
+Shows a file save dialog and calls the callback method with the file path.
+For the options object see https://www.electronjs.org/docs/api/dialog#dialogshowsavedialogsyncbrowserwindow-options
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+callback | function | Callback to be called | Required
+options | object | Dialog's options | Optional
+
+Core options are
+
+title: String the dialog title
+defaultPath: String - absolute directory path, absolute file path, or file name to use by default.
+buttonLabel: String - custom label for the confirmation button, when left empty the default label will be used.
+filters: Array<{name: String, extensions: Array<String>}> - an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
+
+### showSaveDialogSync
+To not block any process, showSaveDialog with a callback method is preferred over this method
+For the options object see https://www.electronjs.org/docs/api/dialog#dialogshowsavedialogsyncbrowserwindow-options
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+options | object | Dialog's options | Optional
+
+Core options are
+
+title: String the dialog title
+defaultPath: String - absolute directory path, absolute file path, or file name to use by default.
+buttonLabel: String - custom label for the confirmation button, when left empty the default label will be used.
+filters: Array<{name: String, extensions: Array<String>}> - an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
+
+### showOpenDialog
+Shows a file open dialog and calls the callback with the selected file path(s)
+For the options object see https://www.electronjs.org/docs/api/dialog#dialogshowopendialogbrowserwindow-options
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+callback | function | Callback to be called | Required
+options | object | Dialog's options | Optional
+
+Core options are
+ 
+title: String the dialog title
+defaultPath: String the default (starting) path
+buttonLabel: String custom label for the confirmation button, when left empty the default label will be used.
+filters: Array<{name: String, extensions: Array<String>}> an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
+properties: an Array of property keywords such as 
+ 	openFile: Allow files to be selected.
+ 	openDirectory: Allow directories to be selected.
+	multiSelections: Allow multiple paths to be selected.
+
+### showOpenDialogSync
+Shows a file open dialog and calls the callback with the selected file path(s)
+To not block any process, showOpenDialog with a callback method is preferred over this method
+For the options object see https://www.electronjs.org/docs/api/dialog#dialogshowopendialogbrowserwindow-options
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+options | object | Dialog's options | Optional
+
+Core options are
+ 
+title: String the dialog title
+defaultPath: String the default (starting) path
+buttonLabel: String custom label for the confirmation button, when left empty the default label will be used.
+filters: Array<{name: String, extensions: Array<String>}> an array of file filters (e.g. [{ name: 'Images', extensions: ['jpg', 'png', 'gif'] }])
+properties: an Array of property keywords such as 
+ 	openFile: Allow files to be selected.
+ 	openDirectory: Allow directories to be selected.
+	multiSelections: Allow multiple paths to be selected.
 
 ### getFileStats
 Return a 'stats' object containing related file's information's. Please use forward slashes (/) instead of backward slashes in the path
