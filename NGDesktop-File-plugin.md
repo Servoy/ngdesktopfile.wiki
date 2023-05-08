@@ -78,6 +78,8 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 path | string | Path to file | Required
 bytes | byte array | File bytes | Required
+callback | function | callback for events | Optional
+passthru | Object | this object is received as a parameter in the callback function | Optional
 
 ### readFile
 Reads the given bytes of a path, the callback is a function that will get as parameters the 'path' as a String and the 'file' as a JSUpload object. If the path is missing or contain only the file name then the native system dialog for opening files it is called. Please use forward slashes (/) instead of backward slashes in the path/filename
@@ -377,3 +379,21 @@ mtime: The timestamp indicating the last time this file was modified.
 ctime: The timestamp indicating the last time the file status was changed.
 
 birthtime: The timestamp indicating the creation time of this file.
+
+
+### writeTempFileSync
+Create a temporary file and write the provided bytes.
+Return a string representing the temporary created path
+
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+bytes | byte[] | Bytes to be written in the temporary file | Required
+
+### clearTempFiles
+Delete temporary created files.
+Return a boolean representing success or failure of the operation.
+Temporary files are automatically deleted when closing ngdesktop
+
+
