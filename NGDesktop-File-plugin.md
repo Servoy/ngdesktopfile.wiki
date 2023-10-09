@@ -364,22 +364,6 @@ ctimeMs: The timestamp indicating the last time the file status was changed expr
 
 birthtimeMs: The timestamp indicating the creation time of this file expressed in milliseconds since the POSIX Epoch.
 
-atimeNs: Only present when bigint: true is passed into the method that generates the object. The timestamp indicating the last time this file was accessed expressed in nanoseconds since the POSIX Epoch.
-
-mtimeNs: Only present when bigint: true is passed into the method that generates the object. The timestamp indicating the last time this file was modified expressed in nanoseconds since the POSIX Epoch.
-
-ctimeNs: Only present when bigint: true is passed into the method that generates the object. The timestamp indicating the last time the file status was changed expressed in nanoseconds since the POSIX Epoch.
-
-birthtimeNs: Only present when bigint: true is passed into the method that generates the object. The timestamp indicating the creation time of this file expressed in nanoseconds since the POSIX Epoch.
-
-atime: The timestamp indicating the last time this file was accessed.
-
-mtime: The timestamp indicating the last time this file was modified.
-
-ctime: The timestamp indicating the last time the file status was changed.
-
-birthtime: The timestamp indicating the creation time of this file.
-
 
 ### writeTempFileSync
 Create a temporary file and write the provided bytes.
